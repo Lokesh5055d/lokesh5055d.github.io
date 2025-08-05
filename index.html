@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lokeshwara Reddy Seelam - Senior Azure Data Engineer</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .header {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 40px;
+            margin-bottom: 30px;
+            text-align: center;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 60px;
+            color: white;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+        }
+        
+        .title {
+            color: #667eea;
+            font-size: 1.3em;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+        
+        .badges {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin: 20px 0;
+            flex-wrap: wrap;
+        }
+        
+        .badge {
+            background: #667eea;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-size: 0.9em;
+            transition: transform 0.3s;
+        }
+        
+        .badge:hover {
+            transform: translateY(-2px);
+            background: #5a67d8;
+        }
+        
+        .section {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        
+        .section h2 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            font-size: 1.8em;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+        
+        .tech-stack {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+        
+        .tech-item {
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+            padding: 15px;
+            border-radius: 15px;
+            text-align: center;
+            font-weight: 600;
+            transition: transform 0.3s;
+        }
+        
+        .tech-item:hover {
+            transform: scale(1.05);
+        }
+        
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        
+        .project-card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        
+        .project-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .project-card h3 {
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+        
+        .project-link {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            text-decoration: none;
+            margin-top: 15px;
+            transition: background 0.3s;
+        }
+        
+        .project-link:hover {
+            background: #5a67d8;
+        }
+        
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #2c3e50;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        
+        .contact-item:hover {
+            color: #667eea;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+            
+            .header {
+                padding: 20px;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+            
+            .badges {
+                gap: 10px;
+            }
+            
+            .contact-info {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="profile-img">
+                <i class="fas fa-user"></i>
+            </div>
+            <h1>Lokeshwara Reddy Seelam</h1>
+            <p class="title">Senior Azure Data Engineer | 10+ Years Experience | Fidelity Investments (USA)</p>
+            
+            <div class="badges">
+                <a href="https://www.linkedin.com/in/lokesh-seelam" class="badge" target="_blank">
+                    <i class="fab fa-linkedin"></i> LinkedIn
+                </a>
+                <a href="mailto:lokeshreddy22@gmail.com" class="badge">
+                    <i class="fas fa-envelope"></i> Email
+                </a>
+                <a href="https://github.com/Lokesh5055d" class="badge" target="_blank">
+                    <i class="fab fa-github"></i> GitHub
+                </a>
+                <span class="badge">
+                    <i class="fas fa-map-marker-alt"></i> Manassas, VA
+                </span>
+            </div>
+        </header>
+        
+        <section class="section">
+            <h2><i class="fas fa-user-circle"></i> About Me</h2>
+            <p style="font-size: 1.1em; line-height: 1.8; color: #555;">
+                Hi! I'm Lokesh, a Senior Azure Data Engineer passionate about building scalable, cloud-native pipelines for real-time analytics and automation. 
+                I specialize in <strong>Azure, Databricks, PySpark, Data Factory, Event Hubs, Delta Lake, and CI/CD</strong> workflows.
+                <br><br>
+                I'm focused on <strong>financial data platforms</strong>, <strong>data lakehouse architectures</strong>, and <strong>streaming systems</strong> with 10+ years of experience designing enterprise-grade solutions.
+            </p>
+        </section>
+        
+        <section class="section">
+            <h2><i class="fas fa-tools"></i> Tech Stack</h2>
+            <div class="tech-stack">
+                <div class="tech-item">Azure</div>
+                <div class="tech-item">Databricks</div>
+                <div class="tech-item">Apache Spark</div>
+                <div class="tech-item">Python</div>
+                <div class="tech-item">SQL</div>
+                <div class="tech-item">Terraform</div>
+                <div class="tech-item">GitHub Actions</div>
+                <div class="tech-item">Data Factory</div>
+                <div class="tech-item">Event Hubs</div>
+                <div class="tech-item">Delta Lake</div>
+                <div class="tech-item">Power BI</div>
+                <div class="tech-item">Docker</div>
+            </div>
+        </section>
+        
+        <section class="section">
+            <h2><i class="fas fa-project-diagram"></i> Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Cloud Intelligence Hub</h3>
+                    <p>Azure-native real-time data platform for financial analytics with Event Hubs, Databricks, and Power BI integration.</p>
+                    <a href="https://github.com/Lokesh5055d/cloud-intelligence-hub" class="project-link" target="_blank">
+                        <i class="fab fa-github"></i> View Project
+                    </a>
+                </div>
+                
+                <div class="project-card">
+                    <h3>Databricks Best Practices</h3>
+                    <p>PySpark optimization, notebooks, and performance tuning tips for enterprise data processing.</p>
+                    <a href="https://github.com/Lokesh5055d/databricks-best-practices" class="project-link" target="_blank">
+                        <i class="fab fa-github"></i> View Project
+                    </a>
+                </div>
+                
+                <div class="project-card">
+                    <h3>ADF Automation Framework</h3>
+                    <p>Parameterized Azure Data Factory pipelines with comprehensive CI/CD automation.</p>
+                    <a href="https://github.com/Lokesh5055d/adf-automation-framework" class="project-link" target="_blank">
+                        <i class="fab fa-github"></i> View Project
+                    </a>
+                </div>
+                
+                <div class="project-card">
+                    <h3>Streaming IoT Pipeline</h3>
+                    <p>Real-time IoT data processing pipeline: IoT <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lokeshwara Reddy Seelam - Senior Azure Data Engineer</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .header {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 40px;
+            margin-bottom: 30px;
+            text-align: center;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 60px;
+            color: white;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+        }
+        
+        .title {
+            color: #667eea;
+            font-size: 1.3em;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+        
+        .badges {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin: 20px 0;
+            flex-wrap: wrap;
+        }
+        
+        .badge {
+            background: #667eea;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-size: 0.9em;
+            transition: transform 0.3s;
+        }
+        
+        .badge:hover {
+            transform: translateY(-2px);
+            background: #5a67d8;
+        }
+        
+        .section {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        
+        .section h2 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            font-size: 1.8em;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+        
+        .tech-stack {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+        
+        .tech-item {
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+            padding: 15px;
+            border-radius: 15px;
+            text-align: center;
+            font-weight: 600;
+            transition: transform 0.3s;
+        }
+        
+        .tech-item:hover {
+            transform: scale(1.05);
+        }
+        
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        
+        .project-card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        
+        .project-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .project-card h3 {
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+        
+        .project-link {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            text-decoration: none;
+            margin-top: 15px;
+            transition: background 0.3s;
+        }
+        
+        .project-link:hover {
+            background: #5a67d8;
+        }
+        
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #2c3e50;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        
+        .contact-item:hover {
+            color: #667eea;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+            
+            .header {
+                padding: 20px;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+            
+            .badges {
+                gap: 10px;
+            }
+            
+            .contact-info {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="profile-img">
+                <i class="fas fa-user"></i>
+            </div>
+            <h1>Lokeshwara Reddy Seelam</h1>
+            <p class="title">Senior Azure Data Engineer | 10+ Years Experience | Fidelity Investments (USA)</p>
+            
+            <div class="badges">
+                <a href="https://www.linkedin.com/in/lokesh-seelam" class="badge" target="_blank">
+                    <i class="fab fa-linkedin"></i> LinkedIn
+                </a>
+                <a href="mailto:lokeshreddy22@gmail.com" class="badge">
+                    <i class="fas fa-envelope"></i> Email
+                </a>
+                <a href="https://github.com/Lokesh5055d" class="badge" target="_blank">
+                    <i class="fab fa-github"></i> GitHub
+                </a>
+                <span class="badge">
+                    <i class="fas fa-map-marker-alt"></i> Manassas, VA
+                </span>
+            </div>
+        </header>
+        
+        <section class="section">
+            <h2><i class="fas fa-user-circle"></i> About Me</h2>
+            <p style="font-size: 1.1em; line-height: 1.8; color: #555;">
+                Hi! I'm Lokesh, a Senior Azure Data Engineer passionate about building scalable, cloud-native pipelines for real-time analytics and automation. 
+                I specialize in <strong>Azure, Databricks, PySpark, Data Factory, Event Hubs, Delta Lake, and CI/CD</strong> workflows.
+                <br><br>
+                I'm focused on <strong>financial data platforms</strong>, <strong>data lakehouse architectures</strong>, and <strong>streaming systems</strong> with 10+ years of experience designing enterprise-grade solutions.
+            </p>
+        </section>
+        
+        <section class="section">
+            <h2><i class="fas fa-tools"></i> Tech Stack</h2>
+            <div class="tech-stack">
+                <div class="tech-item">Azure</div>
+                <div class="tech-item">Databricks</div>
+                <div class="tech-item">Apache Spark</div>
+                <div class="tech-item">Python</div>
+                <div class="tech-item">SQL</div>
+                <div class="tech-item">Terraform</div>
+                <div class="tech-item">GitHub Actions</div>
+                <div class="tech-item">Data Factory</div>
+                <div class="tech-item">Event Hubs</div>
+                <div class="tech-item">Delta Lake</div>
+                <div class="tech-item">Power BI</div>
+                <div class="tech-item">Docker</div>
+            </div>
+        </section>
+        
+        <section class="section">
+            <h2><i class="fas fa-project-diagram"></i> Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Cloud Intelligence Hub</h3>
+                    <p>Azure-native real-time data platform for financial analytics with Event Hubs, Databricks, and Power BI integration.</p>
+                    <a href="https://github.com/Lokesh5055d/cloud-intelligence-hub" class="project-link" target="_blank">
+                        <i class="fab fa-github"></i> View Project
+                    </a>
+                </div>
+                
+                <div class="project-card">
+                    <h3>Databricks Best Practices</h3>
+                    <p>PySpark optimization, notebooks, and performance tuning tips for enterprise data processing.</p>
+                    <a href="https://github.com/Lokesh5055d/databricks-best-practices" class="project-link" target="_blank">
+                        <i class="fab fa-github"></i> View Project
+                    </a>
+                </div>
+                
+                <div class="project-card">
+                    <h3>ADF Automation Framework</h3>
+                    <p>Parameterized Azure Data Factory pipelines with comprehensive CI/CD automation.</p>
+                    <a href="https://github.com/Lokesh5055d/adf-automation-framework" class="project-link" target="_blank">
+                        <i class="fab fa-github"></i> View Project
+                    </a>
+                </div>
+                
+                <div class="project-card">
+                    <h3>Streaming IoT Pipeline</h3>
+                    <p>Real-time IoT data processing pipeline: IoT <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lokeshwara Reddy Seelam - Senior Azure Data Engineer</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .header {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 40px;
+            margin-bottom: 30px;
+            text-align: center;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 60px;
+            color: white;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+        }
+        
+        .title {
+            color: #667eea;
+            font-size: 1.3em;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+        
+        .badges {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin: 20px 0;
+            flex-wrap: wrap;
+        }
+        
+        .badge {
+            background: #667eea;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-size: 0.9em;
+            transition: transform 0.3s;
+        }
+        
+        .badge:hover {
+            transform: translateY(-2px);
+            background: #5a67d8;
+        }
+        
+        .section {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        
+        .section h2 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            font-size: 1.8em;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+        
+        .tech-stack {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+        
+        .tech-item {
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+            padding: 15px;
+            border-radius: 15px;
+            text-align: center;
+            font-weight: 600;
+            transition: transform 0.3s;
+        }
+        
+        .tech-item:hover {
+            transform: scale(1.05);
+        }
+        
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        
+        .project-card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        
+        .project-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .project-card h3 {
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+        
+        .project-link {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            text-decoration: none;
+            margin-top: 15px;
+            transition: background 0.3s;
+        }
+        
+        .project-link:hover {
+            background: #5a67d8;
+        }
+        
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #2c3e50;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        
+        .contact-item:hover {
+            color: #667eea;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+            
+            .header {
+                padding: 20px;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+            
+            .badges {
+                gap: 10px;
+            }
+            
+            .contact-info {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="profile-img">
+                <i class="fas fa-user"></i>
+            </div>
+            <h1>Lokeshwara Reddy Seelam</h1>
+            <p class="title">Senior Azure Data Engineer | 10+ Years Experience | Fidelity Investments (USA)</p>
+            
+            <div class="badges">
+                <a href="https://www.linkedin.com/in/lokesh-seelam" class="badge" target="_blank">
+                    <i class="fab fa-linkedin"></i> LinkedIn
+                </a>
+                <a href="mailto:lokeshreddy22@gmail.com" class="badge">
+                    <i class="fas fa-envelope"></i> Email
+                </a>
+                <a href="https://github.com/Lokesh5055d" class="badge" target="_blank">
+                    <i class="fab fa-github"></i> GitHub
+                </a>
+                <span class="badge">
+                    <i class="fas fa-map-marker-alt"></i> Manassas, VA
+                </span>
+            </div>
+        </header>
+        
+        <section class="section">
+            <h2><i class="fas fa-user-circle"></i> About Me</h2>
+            <p style="font-size: 1.1em; line-height: 1.8; color: #555;">
+                Hi! I'm Lokesh, a Senior Azure Data Engineer passionate about building scalable, cloud-native pipelines for real-time analytics and automation. 
+                I specialize in <strong>Azure, Databricks, PySpark, Data Factory, Event Hubs, Delta Lake, and CI/CD</strong> workflows.
+                <br><br>
+                I'm focused on <strong>financial data platforms</strong>, <strong>data lakehouse architectures</strong>, and <strong>streaming systems</strong> with 10+ years of experience designing enterprise-grade solutions.
+            </p>
+        </section>
+        
+        <section class="section">
+            <h2><i class="fas fa-tools"></i> Tech Stack</h2>
+            <div class="tech-stack">
+                <div class="tech-item">Azure</div>
+                <div class="tech-item">Databricks</div>
+                <div class="tech-item">Apache Spark</div>
+                <div class="tech-item">Python</div>
+                <div class="tech-item">SQL</div>
+                <div class="tech-item">Terraform</div>
+                <div class="tech-item">GitHub Actions</div>
+                <div class="tech-item">Data Factory</div>
+                <div class="tech-item">Event Hubs</div>
+                <div class="tech-item">Delta Lake</div>
+                <div class="tech-item">Power BI</div>
+                <div class="tech-item">Docker</div>
+            </div>
+        </section>
+        
+        <section class="section">
+            <h2><i class="fas fa-project-diagram"></i> Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Cloud Intelligence Hub</h3>
+                    <p>Azure-native real-time data platform for financial analytics with Event Hubs, Databricks, and Power BI integration.</p>
+                    <a href="https://github.com/Lokesh5055d/cloud-intelligence-hub" class="project-link" target="_blank">
+                        <i class="fab fa-github"></i> View Project
+                    </a>
+                </div>
+                
+                <div class="project-card">
+                    <h3>Databricks Best Practices</h3>
+                    <p>PySpark optimization, notebooks, and performance tuning tips for enterprise data processing.</p>
+                    <a href="https://github.com/Lokesh5055d/databricks-best-practices" class="project-link" target="_blank">
+                        <i class="fab fa-github"></i> View Project
+                    </a>
+                </div>
+                
+                <div class="project-card">
+                    <h3>ADF Automation Framework</h3>
+                    <p>Parameterized Azure Data Factory pipelines with comprehensive CI/CD automation.</p>
+                    <a href="https://github.com/Lokesh5055d/adf-automation-framework" class="project-link" target="_blank">
+                        <i class="fab fa-github"></i> View Project
+                    </a>
+                </div>
+                
+                <div class="project-card">
+                    <h3>Streaming IoT Pipeline</h3>
+                    <p>Real-time IoT data processing pipeline: IoT 
